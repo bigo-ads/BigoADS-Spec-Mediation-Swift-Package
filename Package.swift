@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/bigo-ads/BigoADS-Spec-Swift-Package.git",
-            exact: "6.2.0"
+            exact: "6.3.0"
         ),
     ],
     targets: [
@@ -50,23 +50,23 @@ let package = Package(
         ),
         .binaryTarget(
             name: "bigo_ads_admob_adapter",
-            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/bigo_ads_admob_adapter_spec_6.2.0.0_53.zip",
-            checksum: "1944e49c7a5497719d3742adb7fe484e8a7738718cda77a582c81a52c47652b5"
+            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/bigo_ads_admob_adapter_spec_6.3.0.0_55.zip",
+            checksum: "3325422f054aac7ac7682a4bbbdc080bbb2cbd48a749b066aa2c32b318127dbe"
         ),
         .binaryTarget(
             name: "bigo_ads_ironsource_adapter",
-            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/bigo-ads-ironsource-adapter_spec_6.2.0.0_53.zip",
-            checksum: "ca50328805fbe6e10313561a1e2760298436212e4a7b015dc5d51bd0ef68e5b7"
+            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/bigo-ads-ironsource-adapter_spec_6.3.0.0_55.zip",
+            checksum: "562ef31ad6b032a2f67008f7789297ec359be5ae082e285a4329defa1232d8bf"
         ),
         .binaryTarget(
             name: "bigo_ads_max_adapter",
-            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/bigo_ads_max_adapter_spec_6.2.0.0_53.zip",
-            checksum: "78d8c1cda48799438e6f2bf5aaad2b324c54b3774b72ebb0dc8301604ec0a645"
+            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/bigo_ads_max_adapter_spec_6.3.0.0_55.zip",
+            checksum: "bfd5b6d4bded62668b2a4632008241a929f40ddd959ef08f415ce49ea373a279"
         ),
         .binaryTarget(
             name: "bigo_ads_new_max_adapter",
-            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/bigo_ads_new_max_adapter_spec_6.2.0.0_53.zip",
-            checksum: "66f485f6b03e80daeafda76cc2814e815a31b46301bff568115bb56730da42a2"
+            url: "https://static-fed-oss.adsbigo.com/bigoads-framework/bigo_ads_new_max_adapter_spec_6.3.0.0_55.zip",
+            checksum: "73d9080d3d71664e4fdde156b01a5905ecbe60c79ea9655e06b690cfee4525d1"
         ),
     ]
 )
